@@ -19,6 +19,8 @@ body {
 button, input { font: inherit; }
 .shell { width: min(1120px, calc(100% - 32px)); margin: auto; padding: 28px 0 48px; display: grid; gap: 16px; }
 .topbar, .panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.header-actions { display: flex; gap: 8px; }
+.share-button { background: var(--cyan); }
 .eyebrow, .panel-kicker { color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
 .eyebrow { text-decoration: none; }
 h1, h2, p { margin: 0; }
