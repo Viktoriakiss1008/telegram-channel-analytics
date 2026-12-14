@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#17233a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
   <title>Аналітика каналу @IT_2026_stydentka</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,7 +18,10 @@
         <a class="eyebrow" href="https://t.me/IT_2026_stydentka" target="_blank" rel="noreferrer">@IT_2026_stydentka</a>
         <h1>Аналітика каналу</h1>
       </div>
-      <button class="refresh-button" id="refresh" type="button" aria-label="Оновити">↻</button>
+      <div class="header-actions">
+        <button class="refresh-button share-button" id="share" type="button" aria-label="Поділитися посиланням">↗</button>
+        <button class="refresh-button" id="refresh" type="button" aria-label="Оновити">↻</button>
+      </div>
     </header>
 
     <aside class="privacy-note">
