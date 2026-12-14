@@ -1,0 +1,11 @@
+{
+  "name": "Аналітика каналу @IT_2026_stydentka",
+  "short_name": "Аналітика TG",
+  "description": "Публічна аналітика переглядів і реакцій Telegram-каналу",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1627",
+  "theme_color": "#17233a",
+  "lang": "uk"
+}
