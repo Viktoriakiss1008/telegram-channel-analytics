@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17233a">
+  <title>Аналітика каналу @IT_2026_stydentka</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <a class="eyebrow" href="https://t.me/IT_2026_stydentka" target="_blank" rel="noreferrer">@IT_2026_stydentka</a>
+        <h1>Аналітика каналу</h1>
+      </div>
+      <button class="refresh-button" id="refresh" type="button" aria-label="Оновити">↻</button>
+    </header>
+
+    <aside class="privacy-note">
+      <strong>Що доступно Telegram</strong>
+      <span>Загальні перегляди та публічні реакції дописів. Telegram не надає ідентифікацію людей, які переглянули допис.</span>
+    </aside>
+
+    <section class="range-row" aria-label="Період">
+      <button class="range-button active" type="button" data-range="7">7 днів</button>
+      <button class="range-button" type="button" data-range="30">30 днів</button>
+      <button class="range-button" type="button" data-range="90">90 днів</button>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span class="stat-label">Перегляди</span>
+        <strong id="views-total">—</strong>
+        <span class="stat-change" id="views-change">Завантаження</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Реакції</span>
+        <strong id="reactions-total">—</strong>
+        <span class="stat-change" id="reactions-change">Публічні реакції</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Середньо на допис</span>
+        <strong id="views-average">—</strong>
+        <span class="stat-change">За вибраний період</span>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <span class="panel-kicker">Динаміка</span>
+          <h2>Перегляди дописів</h2>
+        </div>
+        <span class="updated" id="updated-at">Дані не завантажено</span>
+      </div>
+      <div class="chart-wrap"><svg id="views-chart" viewBox="0 0 720 240"></svg></div>
+    </section>
+
+    <section class="panel recommendations">
+      <div class="panel-heading">
+        <div>
+          <span class="panel-kicker">Рекомендації</span>
+          <h2>Що публікувати далі</h2>
+        </div>
+      </div>
+      <div class="recommendation-grid" id="recommendations"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <span class="panel-kicker">Зведення</span>
+          <h2>Останні дописи</h2>
+        </div>
+      </div>
+      <div class="posts-list" id="posts-list"></div>
+    </section>
+  </main>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+  <script src="app.js"></script>
+</body>
+</html>
