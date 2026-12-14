@@ -193,4 +193,21 @@ rangeButtons.forEach(button => button.addEventListener("click", () => {
 }));
 
 document.querySelector("#refresh").addEventListener("click", loadAnalytics);
+document.querySelector("#share").addEventListener("click", async () => {
+  const shareData = {
+    title: "Аналітика каналу @IT_2026_stydentka",
+    text: "Відкрити аналітику каналу",
+    url: window.location.href
+  };
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+    } else {
+      await navigator.clipboard.writeText(window.location.href);
+      showToast("Посилання скопійовано.");
+    }
+  } catch (error) {
+    if (error.name !== "AbortError") showToast("Не вдалося поділитися посиланням.");
+  }
+});
 loadAnalytics();
